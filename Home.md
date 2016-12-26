@@ -27,7 +27,7 @@ JDollar project took place from year 2009 to
 2013. And it is invented at year 2013. And modified in C/C++ And completly invented at year 2014  and  modified   in  java  and  C#  P.L
 It is invented by wilmix jemin j at C/C++ P.L,JAVA P.L,  and  C# P.L.
 It uses JDollar-java runtime to run the programs.
-
+Using JDollar we can easily construct Remoteserver for security side than java.
 
 JDOLLAR SYNTAX FOR GUI
 ======================
