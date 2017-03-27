@@ -35,6 +35,8 @@ It will   take    2   years  to complete.
 
 JDollar   can   create a  remoteserver in   4 hours.
 
+but JDollar-cdollar  is   invented  in java p.l.
+
 
 JDOLLAR SYNTAX FOR GUI
 ======================
