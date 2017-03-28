@@ -177,8 +177,8 @@ j)  JDollar -CJAVA
 k)  JDollar-part3
 
 
-What  is  the difference  between   other   programming  languages and  WRIT  programming  langauges ?
-
+What  is  the difference  between   other   programming  languages and  WRIT  programming  languages ?
+=========================================================================================================
 A  Programming  Language  ending  point is   webapplication.
 
 CDollar   supports   security  and  prevents  code  stealing.
