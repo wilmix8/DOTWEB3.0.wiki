@@ -184,7 +184,7 @@ JDollar  also  supports  webapplication,  Research,Inventing OS,  compilers,AI,w
 
 The  major  advantage   in  JDollar is   high  security.
 
-other  major   advantages  of  jdollar  are hidden form competitors.
+other  major   advantages  of  jdollar  are hidden from competitors.
 
 JDollar  is   the  wisdom of  God given  to wilmix solomon  at  year  2013.
 
@@ -196,7 +196,7 @@ JDollar  maintains  shortest  code  which  maintain  High  qualities.
 
 so tutorial   is  about   1%  displayed   to  the  professionals  other  things
 
-are   hidden form  competitors.
+are   hidden from  competitors.
 
   Another  major  advantage  of  Jdollar  is  advanced  business.
 
