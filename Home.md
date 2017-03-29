@@ -179,57 +179,26 @@ k)  JDollar-part3
 
 What  is  the difference  between   other   programming  languages and  WRIT  programming  languages ?
 =========================================================================================================
-A  Programming  Language  ending  point is   webapplication.
-
-CDollar   supports   security  and  prevents  code  stealing.
-
-java  source code  can  be  easily  taken  by JAD.
-
-All WRIT programming  languages  came  by  God  wisdom
-
-but  now  a  days people   did  not  respect  God  or  creator.
-
-we  writ   field   depend  on  God   but  man  depend  on  man
-
-their  works   will fail.
-
-man  made  technology  is   a  dust  for God.
-
-man  is   a   dust  for  God.
-
-So   how   can   man  overtake   writ  technologies.
-
-JIT   hides   most  of  the advantage  since   the  competitors  will
-
-implement  in their  Programming  language.
-
-so  this  is  illegal   according  to writ  policy.
-
-GDollar  supports  compiler  design  can  able   to  prepare  a   technology  with in few  seconds.
-
-CH$ on the  other  hand  support   web application;
-
-or  remote  webapplication both are  same.
 
 JDollar  also  supports  webapplication,  Research,Inventing OS,  compilers,AI,webservices,etc.
 
 The  major  advantage   in  JDollar is   high  security.
 
-other  major   advantage  of  jdollar  are hidden form competitors.
+other  major   advantages  of  jdollar  are hidden form competitors.
 
-JDollar  is   the  wisdom of  God given  to  solomon;
+JDollar  is   the  wisdom of  God given  to wilmix solomon  at  year  2013.
 
-JDollar  has  many  framework  and  latest   technology  than java.
+JDollar  has  many  frameworks  and  latest   technologies  than java.
 
 JDollar itself   a   Big sky technology.
+
+JDollar  maintains  shortest  code  which  maintain  High  qualities.  
 
 so tutorial   is  about   1%  displayed   to  the  professionals  other  things
 
 are   hidden form  competitors.
 
-So one  who  oppose Jdollar and  JAs  is  considered  as  ANtichrist.
-
-and  another  major  advantage  of  Jdollar  is  advanced  business.
+  Another  major  advantage  of  Jdollar  is  advanced  business.
 
   JDollar  can't  be  beaten since   God  wisdom   is  more  powerful  than mankind  intelligence.
 
