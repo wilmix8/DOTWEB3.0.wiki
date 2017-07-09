@@ -204,3 +204,4 @@ are   hidden from  competitors.
 
 Jdollar  is  150 times   Greater   than  java.
 
+Technology code: 12 ;since  it  has  12  pillars.
