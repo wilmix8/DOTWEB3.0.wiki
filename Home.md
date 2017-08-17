@@ -16,9 +16,12 @@ Meaning :  J$  stands    for   Success  and  prosperity.
 -------
 
 
-and  it   is ranked   as  Ranked Z ''''''''''  Powerful Programming Language .
+JDollar(JWEB)   is  Ranked  as WORLD Rank Z'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-and  1000   times   greater  than  JAVA/j2ee.
+(infinitive power infinitive) and so,on.
+
+and JDollar(JWEB)  is  (infinitive power infinitive)   times   greater  than  JAVA/j2ee.
+
 
 but  JDollar  is  the  wisdom  of  God Jehovah 3rd  wisdom  of  wilmix  solomon
 
