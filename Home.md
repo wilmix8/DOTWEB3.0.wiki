@@ -270,3 +270,6 @@ m)  JWEB-WEBC  =>  USed  with  WEBC  -Simulation, hospital  mgt. with  oracledb
 
 n) JWEB-JSHELL =>  used   with  projects  like  Govt with  wdbajdollar  db
 
+
+ Note:  JDollar  is   only  used  in WALLET and  Jdollar(JWEB)   is  focused  mainly  on  remotewebapplication.
+ ====
