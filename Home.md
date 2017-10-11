@@ -2,35 +2,35 @@ Welcome to the JWEB wiki!
 =========================
 
 
-JDollar(J$)  is otherwise  known  as  JWEB.
+DOTWEB3.0(J$)  is otherwise  known  as  JWEB.
 
 
-Definition: "JDOLLAR(J$) is an interactive , System
+Definition: "DOTWEB3.0 is an interactive , System
 
  programming,  OOPS,  Multipurpose, Advanced   Technology  
 
 focused  on  remote webapplications, web   and GUI development".
 
 
-Meaning :  J$  stands    for   Success  and  prosperity.
+Meaning :  DOTWEB3.0  stands    for   Success  and  prosperity.
 -------
 
 
-JDollar(JWEB)   is  Ranked  as WORLD Rank Z'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+DOTWEB3.0(JWEB)   is  Ranked  as WORLD Rank Z'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 (infinitive power infinitive) and so,on.
 
-and JDollar(JWEB)  is  (infinitive power infinitive)   times   greater  than  JAVA/j2ee.
+and DOTWEB3.0(JWEB)  is  (infinitive power infinitive)   times   greater  than  JAVA/j2ee.
 
 
-but  JDollar  is  the  wisdom  of  God Jehovah 3rd  wisdom  of  wilmix  solomon
+but  DOTWEB3.0  is  the  wisdom  of  God Jehovah 3rd  wisdom  of  wilmix  solomon
 
 at  year  2013 ;it  came by  God  Grace.
 
 
 When it was Invented? Who invented it?
 
-JDollar project took place from year 2009 to
+DOTWEB3.0 project took place from year 2009 to
 2013. And it is invented at year 2013. And modified in C/C++ And completly invented at year 2014    and  C#  P.L
 It is invented by wilmix jemin j at C/C++ P.L,CH$,  and  C# P.L.
 And  CH$ is   the  main  reason for  creating   remoteserver  ..
@@ -39,9 +39,9 @@ What   will  happen  when you  create   remoteserver in  java?
 
 It will   take    2   years  to complete.
 
-JDollar   can   create a  remoteserver in   4 hours.
+DOTWEB3.0   can   create a  remoteserver in   4 hours.
 
-but JDollar-cdollar  is   invented  in java p.l.
+but DOTWEB3.0-cdollar  is   invented  in java p.l.
 
 
 JDOLLAR SYNTAX FOR GUI
@@ -70,7 +70,7 @@ JWEB SYNTAX for Enterprise and WEB Development
 <PACK>
 
 <%
-<! JDollar  Web  Code  !>
+<! DOTWEB3.0  Web  Code  !>
 
 %>
 </JDWEB>
@@ -115,7 +115,7 @@ ABOUT JDOLLAR(J$) Advantages:-
 
 8.       It  is  an  User   Friendly  Technology.
 
-9.       It  is   also    used in  GUI   design   like JAVA SWING,  and  JDollarGraphics .
+9.       It  is   also    used in  GUI   design   like JAVA SWING,  and  DOTWEB3.0Graphics .
 
 10.   It  also    support   webservice.
 
@@ -152,12 +152,12 @@ ABOUT  JDOLLAR version 1
 
 
 JDOLLAR  is  the  combination   of   CDollar,GDollar,JSTAR,JAVA,C/C++ OOPS,and  Advanced OOPS.
-JDollar  is   designed   to    be  used  by  C/C++ ,CDollar  Professionals,
+DOTWEB3.0  is   designed   to    be  used  by  C/C++ ,CDollar  Professionals,
 GDollar  Professionals.
 ie)  JDOllar  is  the  Most  standard ,powerful Programming Language.
 
 
-ie)  JDollar  has  12  pillars
+ie)  DOTWEB3.0  has  12  pillars
 
 a)  CDOLLAR-JDOLLAR
 
@@ -171,34 +171,34 @@ f) JAVA1.0 with  25  modules
 
 g)  Advanced Business
 
-h)  JDollar part2
+h)  DOTWEB3.0 part2
 
-g)  JDollarv.1  about  Domains  like  insurance,banking ,etc.
+g)  DOTWEB3.0v.1  about  Domains  like  insurance,banking ,etc.
 
 h)  JDOLLARMODULE9  with   DOTNET interaction.
 
-i)  JDollar  -JDollarv.4
+i)  DOTWEB3.0  -DOTWEB3.0v.4
   
-j)  JDollar -CJAVA
-k)  JDollar-part3
+j)  DOTWEB3.0 -CJAVA
+k)  DOTWEB3.0-part3
 
 
 What  is  the difference  between   other   programming  languages and  WRIT  programming  languages ?
 =========================================================================================================
 
-JDollar  also  supports  webapplication,  Research,Inventing OS,  compilers,AI,webservices,etc.
+DOTWEB3.0  also  supports  webapplication,  Research,Inventing OS,  compilers,AI,webservices,etc.
 
-The  major  advantage   in  JDollar is   high  security.
+The  major  advantage   in  DOTWEB3.0 is   high  security.
 
 other  major   advantages  of  jdollar  are hidden from competitors.
 
-JDollar  is   the  wisdom of  God given  to wilmix solomon  at  year  2013.
+DOTWEB3.0  is   the  wisdom of  God given  to wilmix solomon  at  year  2013.
 
-JDollar  has  many  frameworks  and  latest   technologies  than java.
+DOTWEB3.0  has  many  frameworks  and  latest   technologies  than java.
 
-JDollar itself   a   Big sky technology.
+DOTWEB3.0 itself   a   Big sky technology.
 
-JDollar  maintains  shortest  code  which  maintain  High  qualities.  
+DOTWEB3.0  maintains  shortest  code  which  maintain  High  qualities.  
 
 so tutorial   is  about   1%  displayed   to  the  professionals  other  things
 
@@ -206,7 +206,7 @@ are   hidden from  competitors.
 
   Another  major  advantage  of  Jdollar  is  advanced  business.
 
-  JDollar  can't  be  beaten since   God  wisdom   is  more  powerful  than mankind  intelligence.
+  DOTWEB3.0  can't  be  beaten since   God  wisdom   is  more  powerful  than mankind  intelligence.
 
 Jdollar  is  150 times   Greater   than  java.
 
@@ -223,7 +223,7 @@ d)  JWEBSecurity  e)  JWEBMilitary f) JWEB webservices
 
 g) JWEBOTHER  h)  JWEB FINANCE
 
-i) JDOLLAR-WEBDESIGN with  JDollar-JSTAR(Encrypted  webdesign) j) JWEBJWP
+i) JDOLLAR-WEBDESIGN with  DOTWEB3.0-JSTAR(Encrypted  webdesign) j) JWEBJWP
 
 k)  JWEBAdvancedBusiness
 
@@ -240,19 +240,19 @@ n)  JWEB-JSHELL(used  only  in unix plaform)
 JWEB Shortform of  Business  = (JWEB-(I-B-M-S-M-W-O-F-WD-JWP-AB-JN-JW-JS)).
 
 
-This  is  the   technology   list  which  is    used   with  Jdollar(JWEB)  domains or   Jdollar(JWEB)  14 modules
+This  is  the   technology   list  which  is    used   with  DOTWEB3.0  domains or   DOTWEB3.0  14 modules
 
 A)  JWEBInsurance  with  IMF  Framework  with  OAKJAVA7  with oracle db
 
-b)  JWEBBANKING  with  CH$ Technology and  Jdollarpart2 with  wnosql db
+b)  JWEBBANKING  with  CH$ Technology and  DOTWEB3.0part2 with  wnosql db
 
-c)  JWEBMARKETING  with  JDollar(JWEB) part2 with  oracle db
+c)  JWEBMARKETING  with  DOTWEB3.0(JWEB) part2 with  oracle db
 
 d)  JWEB SECURITY  with  NJDOLLAR  and  SLING  technology with  wnosqldb
 
-e)  JWEB  with  JDollar-JSTAR(webdesign +encryption) and  JDollar -CWP WEBDESIGN (JDOLLAR WEBDESIGNS p.l)  with  mysql db
+e)  JWEB  with  DOTWEB3.0-JSTAR(webdesign +encryption) and  DOTWEB3.0 -CWP WEBDESIGN (DOTWEB3.0WEBDESIGNS p.l)  with  mysql db
 
-f)  JWEB-WEBSERVICES  - with  Jdollar(JWEB) part1  and  JDollar(JWEB) part2  modules
+f)  JWEB-WEBSERVICES  - with  DOTWEB3.0 part1  and  DOTWEB3.0(JWEB) part2  modules
 
 g)  JWEBOTHER - with  NSTAR  or  RDOTNET  modules and  SLING technology  and  JWEBPart2 with  oracle db
 
@@ -271,5 +271,5 @@ m)  JWEB-WEBC  =>  USed  with  WEBC  -Simulation, hospital  mgt. with  oracledb
 n) JWEB-JSHELL =>  used   with  projects  like  Govt with  wdbajdollar  db
 
 
- Note:  JDollar  is   only  used  in WALLET and  Jdollar(JWEB)   is  focused  mainly  on  remotewebapplication.
+ Note:  DOTWEB3.0  is   only  used  in WALLET and  DOTWEB3.0   is  focused  mainly  on  remotewebapplication.
  ====
