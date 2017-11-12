@@ -341,6 +341,6 @@ m)  JWEB-WEBC  =>  USed  with  WEBC  -Simulation, hospital  mgt. with  oracledb
 
 n) JWEB-JSHELL =>  used   with  projects  like  Govt with  wdbajdollar  db
 
+Note:
 
- Note:  DOTWEB3.0  is   only  used  in WALLET and  DOTWEB3.0   is  focused  mainly  on  remotewebapplication.
- ====
+ DOTWEB3.0 is only used in WALLET and DOTWEB3.0 is focused mainly on JX-MEM RemoteWebapplication-TYPE-3.
