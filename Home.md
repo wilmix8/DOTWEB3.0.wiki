@@ -1,13 +1,11 @@
 Welcome to the DOTWEB3.0 wiki!
 ==============================
 
+"DOTWEB3.0 is an JX-MEM RemoteWebapplication(TYPE-3) ,interactive System
 
-Definition: "DOTWEB3.0  is an interactive , System
+programming, OOPS, Multipurpose, Advanced Technology
 
- programming,  OOPS,  Multipurpose, Advanced   Technology  
-
-focused  on  remote webapplications, web   and GUI development".
-
+focused on remote webapplications, web and GUI development".
 
 Meaning :  
 -------
