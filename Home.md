@@ -1,23 +1,21 @@
 Welcome to the DOTWEB3.0 wiki!
 ===
-</Jdollar>
 
-Note: Extension :  .j$
 
 
 JWEB SYNTAX for Enterprise and WEB Development
 ==========================================
 
 
-<JDWEB>
+<DOTWEB3.0>
 
 <PACK>
 
 <%
-<! JDollar  Web  Code  !>
+<! DOTWEB3.0  Web  Code  !>
 
 %>
-</JDWEB>
+</DOTWEB3.0>
 
 Note :  Extension:  .jwp
 
@@ -25,21 +23,8 @@ Note :  Extension:  .jwp
 DOTWEB3.0 SYNTAX for web and mobile development:
 
 
-<JDOLLAR>
 
-@JRemote
-
-<%
-
-<!  OOPS  code  !>
-
- %>
-</JDOLLAR>
-
-
-Note: Extension :  .j$
-
-ABOUT DOTWEB3.0-JWEB-J$  Advantages:-
+ABOUT DOTWEB3.0-JWEB  Advantages:-
 =================================
 
 
@@ -93,7 +78,7 @@ and  soon.
 
 
 
-ABOUT  DOTWEB3.0-JWEB-J$  version 1 
+ABOUT  DOTWEB3.0-JWEB  version 1 
 ========================
 
 
